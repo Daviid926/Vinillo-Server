@@ -11,6 +11,12 @@ Tu propio reproductor de música en la red local: el ordenador guarda la bibliot
 - Interfaz adaptable a móvil y escritorio.
 - Integración opcional con Last.fm y normalización de volumen mediante FFmpeg.
 
+## Desarrollo del proyecto
+
+Vinilo Server ha sido desarrollado mediante **vibe coding**, utilizando herramientas de inteligencia artificial como apoyo durante la programación. El proceso ha estado **supervisado por el autor**, que ha dirigido el desarrollo, definido las funcionalidades y revisado y probado el resultado.
+
+La asistencia de IA no sustituye la responsabilidad del autor sobre las decisiones, el mantenimiento y las contribuciones que se incorporen al proyecto.
+
 ## Requisitos
 
 - Python 3.9 o superior.
