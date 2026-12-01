@@ -1,0 +1,32 @@
+# Datos locales y caches (no subir a GitHub)
+.env
+.env.*
+!.env.example
+library_cache.json
+genres_cache.json
+loudness_cache.json
+playlists.json
+lyrics_cache/
+norm_cache/
+__pycache__/
+*.py[cod]
+*.log
+
+# Biblioteca musical y archivos de audio
+musica/
+Music/
+*.mp3
+*.flac
+*.wav
+*.ogg
+*.oga
+*.m4a
+*.aac
+*.opus
+*.weba
+
+# Configuracion local de editores/sistemas
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
